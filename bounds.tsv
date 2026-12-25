@@ -1,0 +1,23 @@
+q	n	d	track	brouwer_lb	brouwer_ub	prior_public_ub	prior_ref	unconditional_ub	unconditional_route	best_ub	best_route	exact_size_N	improvement_vs_prior	one_step_min	uncond_cert	best_cert
+3	11	4	U_GE_16	1458	2561	2524	Hashimoto (Zenodo 24912280, 2026-12-07)	2516	U	2489	E	2490	35	2673	certs/unconditional/A3_11_4_ub2516_U.json.gz	certs/exact_size/A3_11_4_ub2489_E.json.gz
+3	12	5	E_ONLY_6	729	1557	1545	VanderGalien v1.1 (Zenodo 25164848, 2026-12-13)	-	-	1542	E	1543	3	2187	-	certs/exact_size/A3_12_5_ub1542_E.json.gz
+3	13	4	E_ONLY_6	13122	19270	19092	VanderGalien v1.1 (Zenodo 25164848, 2026-12-13)	-	-	19026	E	19027	66	19683	-	certs/exact_size/A3_13_4_ub19026_E.json.gz
+3	13	5	U_GE_16	2187	4078	4077	VanderGalien v1.0 (Zenodo 25161090, 2026-12-13)	4058	U	4058	U	-	19	4626	certs/unconditional/A3_13_5_ub4058_U.json.gz	certs/unconditional/A3_13_5_ub4058_U.json.gz
+3	14	4	U_GE_16	27702	54774	54730	VanderGalien v1.1 (Zenodo 25164848, 2026-12-13)	54508	U	54355	E	54356	375	57078	certs/unconditional/A3_14_4_ub54508_U.json.gz	certs/exact_size/A3_14_4_ub54355_E.json.gz
+3	14	5	U_GE_16	6561	10624	10557	Hashimoto (Zenodo 24912280, 2026-12-07)	10468	U	10468	U	-	89	12174	certs/unconditional/A3_14_5_ub10468_U.json.gz	certs/unconditional/A3_14_5_ub10468_U.json.gz
+3	14	6	U_GE_16	2187	3660	3659	VanderGalien v1.1 (Zenodo 25164848, 2026-12-13)	3642	U	3642	U	-	17	4058	certs/unconditional/A3_14_6_ub3642_U.json.gz	certs/unconditional/A3_14_6_ub3642_U.json.gz
+3	15	4	U_GE_16	83106	149585	148279	VanderGalien v1.1 (Zenodo 25164848, 2026-12-13)	147727	U	147683	E	147684	596	153433	certs/unconditional/A3_15_4_ub147727_U.json.gz	certs/exact_size/A3_15_4_ub147683_E.json.gz
+3	15	5	U_GE_16	10206	29213	29142	VanderGalien v1.1 (Zenodo 25164848, 2026-12-13)	28951	GE	28951	GE	28952	191	31404	certs/unconditional/A3_15_5_ub28951_GE.json.gz	certs/unconditional/A3_15_5_ub28951_GE.json.gz
+3	15	6	U_GE_16	3321	9904	9885	VanderGalien v1.1 (Zenodo 25164848, 2026-12-13)	9852	U	9836	E	9837	49	10468	certs/unconditional/A3_15_6_ub9852_U.json.gz	certs/exact_size/A3_15_6_ub9836_E.json.gz
+3	15	7	U_GE_16	729	2204	2201	VanderGalien v1.1 (Zenodo 25164848, 2026-12-13)	2198	U	2198	U	-	3	2415	certs/unconditional/A3_15_7_ub2198_U.json.gz	certs/unconditional/A3_15_7_ub2198_U.json.gz
+3	16	4	U_GE_16	216513	424001	423974	VanderGalien v1.1 (Zenodo 25164848, 2026-12-13)	423174	U	423174	U	-	800	434718	certs/unconditional/A3_16_4_ub423174_U.json.gz	certs/unconditional/A3_16_4_ub423174_U.json.gz
+3	16	5	U_GE_16	19683	77217	77196	VanderGalien v1.1 (Zenodo 25164848, 2026-12-13)	77067	U	77067	U	-	129	86853	certs/unconditional/A3_16_5_ub77067_U.json.gz	certs/unconditional/A3_16_5_ub77067_U.json.gz
+3	16	6	U_GE_16	6561	27356	27293	VanderGalien v1.1 (Zenodo 25164848, 2026-12-13)	27216	U	27176	E	27177	117	28951	certs/unconditional/A3_16_6_ub27216_U.json.gz	certs/exact_size/A3_16_6_ub27176_E.json.gz
+3	16	7	U_GE_16	1458	6235	6228	VanderGalien v1.1 (Zenodo 25164848, 2026-12-13)	6205	U	6205	U	-	23	6594	certs/unconditional/A3_16_7_ub6205_U.json.gz	certs/unconditional/A3_16_7_ub6205_U.json.gz
+3	16	8	U_GE_16	486	1923	1913	VanderGalien v1.1 (Zenodo 25164848, 2026-12-13)	1906	U	1898	E	1899	15	2052	certs/unconditional/A3_16_8_ub1906_U.json.gz	certs/exact_size/A3_16_8_ub1898_E.json.gz
+4	9	4	E_ONLY_6	1152	2314	2245	VanderGalien v1.0 (Zenodo 25161090, 2026-12-13)	-	-	2240	E	2241	5	2252	-	certs/exact_size/A4_9_4_ub2240_E.json.gz
+4	10	4	E_ONLY_6	4192	8951	8830	VanderGalien v1.0 (Zenodo 25161090, 2026-12-13)	-	-	8826	E	8827	4	8960	-	certs/exact_size/A4_10_4_ub8826_E.json.gz
+4	10	5	U_GE_16	1024	2045	2043	VanderGalien v1.1 (Zenodo 25164848, 2026-12-13)	2018	U	2015	E	2016	28	2048	certs/unconditional/A4_10_5_ub2018_U.json.gz	certs/exact_size/A4_10_5_ub2015_E.json.gz
+4	11	6	U_GE_16	1024	1780	1754	VanderGalien v1.1 (Zenodo 25164848, 2026-12-13)	1667	U	1653	E	1654	101	1920	certs/unconditional/A4_11_6_ub1667_U.json.gz	certs/exact_size/A4_11_6_ub1653_E.json.gz
+4	12	6	E_ONLY_6	4096	5864	5825	VanderGalien v1.0 (Zenodo 25161090, 2026-12-13)	-	-	5814	E	5815	11	6225	-	certs/exact_size/A4_12_6_ub5814_E.json.gz
+5	10	5	E_ONLY_6	3125	9559	9534	VanderGalien v1.0 (Zenodo 25161090, 2026-12-13)	-	-	9531	E	9532	3	9591	-	certs/exact_size/A5_10_5_ub9531_E.json.gz

@@ -1,0 +1,27 @@
+{
+ "archive_files": 39,
+ "baseline_checked_date": "2026-12-25",
+ "cells_by_q": {
+  "3": 16,
+  "4": 5,
+  "5": 1
+ },
+ "cells_e_only": 6,
+ "cells_total": 22,
+ "cells_u_ge": 16,
+ "cells_u_ge_tightened_by_e": 8,
+ "certificates_by_route": {
+  "E": 14,
+  "GE": 1,
+  "U": 15
+ },
+ "certificates_exact_size": 14,
+ "certificates_total": 30,
+ "certificates_unconditional_track": 16,
+ "contradictions": 0,
+ "one_step_checked": 22,
+ "pd_blocks_verified": 3614,
+ "status": "v1.0",
+ "total_improvement_vs_prior_16_uncond": 2282,
+ "total_improvement_vs_prior_22": 2679
+}

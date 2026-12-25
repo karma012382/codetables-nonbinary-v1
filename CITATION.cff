@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these certificates or verification code, please cite this archive as below."
+title: "Improved upper bounds for general nonbinary codes A_q(n, d) (q = 3, 4, 5): exact certificates and verification"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-25"
+doi: "10.5281/zenodo.25627414"
+license: CC-BY-4.0
+authors:
+  - name: "KΛRMA Research"
+abstract: "Cleanroom archive of 30 exact-integer three-point Terwilliger SDP dual certificates establishing 22 strictly improved upper bounds for general unrestricted q-ary codes A_q(n, d) over alphabets q = 3, 4, 5 (16 cells certified without subcode transfer via unconditional or lower-size conditional rows, plus 6 additional cells and 8 tightenings via exact-size contradiction and hereditary subcode transfer), together with self-contained soundness proofs and a standalone zero-float Python standard-library verifier."
+keywords:
+  - "coding theory"
+  - "nonbinary codes"
+  - "unrestricted codes"
+  - "Terwilliger algebra"
+  - "semidefinite programming bounds"
+  - "exact rational certificates"
