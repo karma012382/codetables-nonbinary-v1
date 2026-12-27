@@ -173,7 +173,11 @@ def sha256_file(path):
 
 def all_files(root):
     out = []
-    for d, _, fs in os.walk(root):
+    for d, dirs, fs in os.walk(root):
+        if d == root and ".git" in dirs:
+            dirs.remove(".git")
+        if d == root and ".gitattributes" in fs:
+            fs.remove(".gitattributes")
         for f in fs:
             rel = os.path.relpath(os.path.join(d, f), root).replace("\\", "/")
             out.append(rel)
