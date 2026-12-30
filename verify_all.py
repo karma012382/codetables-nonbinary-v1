@@ -173,11 +173,7 @@ def sha256_file(path):
 
 def all_files(root):
     out = []
-    for d, dirs, fs in os.walk(root):
-        if d == root and ".git" in dirs:
-            dirs.remove(".git")
-        if d == root and ".gitattributes" in fs:
-            fs.remove(".gitattributes")
+    for d, _, fs in os.walk(root):
         for f in fs:
             rel = os.path.relpath(os.path.join(d, f), root).replace("\\", "/")
             out.append(rel)
@@ -2445,7 +2441,7 @@ def check_metadata_sync(root, summary_want, bad):
     for token in ("Hereditary Subcode Transfer", "capc", "cylgroup", "union", "fixge", "fixle", "ivu", "ivw", "local"):
         if token not in proofs:
             bad("PROOFS.md missing section/token %r" % (token,))
-    if 'version: "1.0.0"' not in cit or "K\u039bRMA Research" not in cit:
+    if 'version: "1.0.1"' not in cit or "K\u039bRMA Research" not in cit:
         bad("CITATION.cff metadata mismatch")
     if "K\u039bRMA Research" not in lic or "CC BY 4.0" not in lic or "MIT License" not in lic:
         bad("LICENSE metadata mismatch")
