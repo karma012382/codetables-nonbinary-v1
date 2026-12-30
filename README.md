@@ -103,3 +103,5 @@ python3 -I -B -X utf8 quickcheck/quickcheck_nonbinary.py --force-fail
 KΛRMA Research · [First edition](https://doi.org/10.5281/zenodo.25627414)
 
 See [`CITATION.cff`](CITATION.cff) (version `1.0.1`, author `KΛRMA Research`). Data and proof documents: CC BY 4.0. Verification code (`*.py`): MIT License (see [`LICENSE`](LICENSE)).
+
+If you build on these results, please cite this release and let us know: https://thebenchmarque.com/karma-research#krForm
