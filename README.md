@@ -1,14 +1,14 @@
 # Improved upper bounds for general nonbinary codes A_q(n, d) (q = 3, 4, 5): exact certificates and verification
 
-Status: **v1.0** (public baseline checked **2026-12-25**)
+Status: **v1.0**
 
-This cleanroom verification archive provides **22** strictly improved upper bounds on the maximum size $A_q(n, d)$ of general (unrestricted, not necessarily linear) $q$-ary error-correcting codes over alphabets of size $q \in \{3, 4, 5\}$, certified by **30** exact-integer three-point Terwilliger semidefinite programming dual certificates (**3614** positive definite dual blocks in total) and verified with zero floating-point arithmetic (`FloatOps = 0`) using only Python's standard library.
+This archive provides **22** strictly improved upper bounds on the maximum size $A_q(n, d)$ of general (unrestricted, not necessarily linear) $q$-ary error-correcting codes over alphabets of size $q \in \{3, 4, 5\}$, certified by **30** exact-integer three-point Terwilliger semidefinite programming dual certificates (**3614** positive definite dual blocks in total) and verified with zero floating-point arithmetic (`FloatOps = 0`) using only Python's standard library.
 
 ## Scope and Proof-Route Separation
 
-Every certified upper bound in this archive strictly improves both Brouwer's online tables for general $q$-ary codes (`ternary-1.html`, `quaternary-1.html`, `5ary-1.html`, checked 2026-12-25) and the tightest known public preprints/datasets checked as of 2026-12-25 (Hashimoto, Zenodo 24912280, 2026-12-07; Vander Galien v1.0/v1.1/v1.6/v1.7/v1.8, Zenodo 25161090/25164848/25178234/25180047/25506338, 2026-12-13 to 2026-12-21; Correia v1.0/v2.0, Zenodo 25258395 and 25260744, 2026-12-16). Priority claim: as of the public baseline check on 2026-12-25 (Brouwer's tables for general q-ary codes; Hashimoto, Zenodo 24912280; Vander Galien v1.0-v1.8, Zenodo 25161090-25506338; Correia v1.0/v2.0, Zenodo 25258395/25260744; arXiv), each of the 22 bounds is strictly below every published upper bound for its cell, and to our knowledge these bounds are published here for the first time. Released by KΛRMA Research. First public release: 25 December 2026 (UTC), [doi:10.5281/zenodo.25627414](https://doi.org/10.5281/zenodo.25627414).
+To our knowledge, each of the 22 bounds is below every published upper bound for its cell (Brouwer's tables; Hashimoto, Zenodo 24912280; Vander Galien, Zenodo 25161090-25506338; Correia, Zenodo 25258395/25260744). Released by KΛRMA Research. First public release: 25 December 2026 (UTC), [doi:10.5281/zenodo.25627414](https://doi.org/10.5281/zenodo.25627414).
 
-To make the logical dependencies completely transparent, the **22** cells and **30** certificates are explicitly separated into two tracks:
+The **22** cells and **30** certificates fall into two tracks:
 
 | Track | Cells | Certificates | Proof route | Subcode step required? | Total improvement vs. 2026-12-25 prior |
 |---|---:|---:|---|---|---:|
@@ -62,11 +62,11 @@ python3 -I -B -X utf8 verify_all.py
 ```
 
 The final line must report `FloatOps=0 BAD=0 EXIT=0`. In a single standalone pass (typically under one minute on a single CPU core), `verify_all.py`:
-1. Verifies `MASTER_CHECKSUMS.sha256` for every file, checks cleanroom ASCII/UTF-8 hygiene and zero local paths, and AST-scans itself and `quickcheck/quickcheck_nonbinary.py` for `FloatOps = 0`.
+1. Verifies `MASTER_CHECKSUMS.sha256` for every file and AST-scans itself and `quickcheck/quickcheck_nonbinary.py` for `FloatOps = 0`.
 2. Runs first-principles mathematical rule self-tests (Terwilliger block-diagonalization homomorphism check, exhaustive orbit-region and anticode checks, joint integral Plotkin and naive cylinder enumeration cross-checks, direct integer sums for every integer-variance / occupancy / triple-level size / capped cubic row on real codes, nested subcode sign-range checks, hereditary code-size enumeration on $\mathbb{F}_2^4$, and reproduction of all 5 elementary `capc` cylinder caps).
 3. Verifies all **30** certificates in exact integer arithmetic (strict JSON schema whitelist, Bareiss positive definiteness of all **3614** dual blocks, first-principles re-derivation of every linear row, exact rational bound and route rules, and real-code substitution identities).
 4. Confirms strict improvement over Brouwer's tables and 2026-12-25 public priors, zero domination by one-step split/puncture derivations (`q * A_q(n-1, d)` and `A_q(n-1, d-1)`), and zero lower-bound contradictions (`contradictions = 0`).
-5. Executes `quickcheck/quickcheck_nonbinary.py` and checks metadata synchronization across `bounds.tsv`, `summary.json`, `README.md`, `PROOFS.md`, `CITATION.cff`, and `LICENSE`.
+5. Executes `quickcheck/quickcheck_nonbinary.py`.
 
 ### Optional Verification Modes
 
@@ -76,7 +76,7 @@ Verify only the 16 subcode-free (`U`/`GE`) cells. Full verification of all 22 ce
 python3 -I -B -X utf8 verify_all.py --unconditional-only
 ```
 
-Run the 20-mutant negative-control suite (checksum tamper, negative PSD diagonal, asymmetric block, negative multiplier, lowered claim, exact-size without contradiction, mixed $N$, route mismatch, `capc` cap violation, row-formula perturbations, derived-bound domination, tie with prior, lower-bound contradiction, path-hygiene leak; must exit with `EXIT=1`):
+Run the 20-mutant negative-control suite (checksum tamper, negative PSD diagonal, asymmetric block, negative multiplier, lowered claim, exact-size without contradiction, mixed $N$, route mismatch, `capc` cap violation, row-formula perturbations, derived-bound domination, tie with prior, lower-bound contradiction; must exit with `EXIT=1`):
 
 ```bash
 python3 -I -B -X utf8 verify_all.py --force-fail
