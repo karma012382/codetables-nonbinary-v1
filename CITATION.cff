@@ -8,7 +8,7 @@ doi: "10.5281/zenodo.25627414"
 license: CC-BY-4.0
 authors:
   - name: "KΛRMA Research"
-abstract: "Cleanroom archive of 30 exact-integer three-point Terwilliger SDP dual certificates establishing 22 strictly improved upper bounds for general unrestricted q-ary codes A_q(n, d) over alphabets q = 3, 4, 5 (16 cells certified without subcode transfer via unconditional or lower-size conditional rows, plus 6 additional cells and 8 tightenings via exact-size contradiction and hereditary subcode transfer), together with self-contained soundness proofs and a standalone zero-float Python standard-library verifier."
+abstract: "Archive of 30 exact-integer three-point Terwilliger SDP dual certificates establishing 22 strictly improved upper bounds for general unrestricted q-ary codes A_q(n, d) over alphabets q = 3, 4, 5 (16 cells certified without subcode transfer via unconditional or lower-size conditional rows, plus 6 additional cells and 8 tightenings via exact-size contradiction and hereditary subcode transfer), together with self-contained soundness proofs and a standalone zero-float Python standard-library verifier."
 keywords:
   - "coding theory"
   - "nonbinary codes"
